@@ -16,8 +16,31 @@
 	<body>
 		<div class="reveal">
 			<div class="slides">
-				<section>Slide 1</section>
-				<section>Slide 2</section>
+			
+			<section data-markdown data-separator="---" data-separator-vertical="===" data-separator-notes="^Note:">
+  			<textarea data-template>
+
+## Preamble
+
+---
+For the X-axis, positive means to the right
+
+$ +\rightarrow \Sigma F_{x}=0 $
+
+---
+In the Y-axis, positive means up
+
+$ +\uparrow \Sigma F_{y}=0 $
+
+---
+Forces and moments at certain points will use subscripts e.g.
+
+$$ +\rightarrow \Sigma F_{x}=0 $$
+$ F_{Ax}-F_{Bx}=0 $
+
+			  </textarea>
+			</section>
+			
 			</div>
 		</div>
 
@@ -25,15 +48,17 @@
 		<script src="plugin/notes/notes.js"></script>
 		<script src="plugin/markdown/markdown.js"></script>
 		<script src="plugin/highlight/highlight.js"></script>
+		<script src="plugin/math/math.js"></script>
 		<script>
 			// More info about initialization & config:
 			// - https://revealjs.com/initialization/
 			// - https://revealjs.com/config/
 			Reveal.initialize({
 				hash: true,
-
+				slideNumber: true,
+				
 				// Learn about plugins: https://revealjs.com/plugins/
-				plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
+				plugins: [ RevealMarkdown, RevealHighlight, RevealNotes, RevealMath ]
 			});
 		</script>
 	</body>
