@@ -4,7 +4,7 @@
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 
-		<title>reveal.js</title>
+		<title>KMJ20304-beams</title>
 
 		<link rel="stylesheet" href="dist/reset.css">
 		<link rel="stylesheet" href="dist/reveal.css">
@@ -29,14 +29,269 @@
 			<section data-markdown data-separator="---" data-separator-vertical="===" data-separator-notes="^Note:">
   			<textarea data-template>
 
-				
+# Beams
+Note: This week, we are going to talk about beams.
+---
+# ![beam](pics/bending.png)<!-- .element height="70%" width="50%" -->
+source: https://en.wikipedia.org/wiki/Beam_(structure)
+Note: Beams mainly resist loads applied laterally. In contrast with columns' axial loads. The main mode is bending.
+---
+# Cross sections
+# ![ibeam](pics/Ibeam.png)<!-- .element height="70%" width="50%" -->
+Note: Today we are going to talk about the standard beam cross sections. The I-beam or H-beam is commonly seen in industry. Sometimes it is also called the w-beam, where w stands for wide-flange.
+---
+## Stresses
+# ![stressdist](pics/bending-stress-beam.webp)<!-- .element height="70%" width="50%" -->
+
+$$\sigma=\frac{Mc}{I}$$
+
+source: https://mechanicalc.com/reference/beam-analysis
+Note: The stress highest a the top and bottom of the beam. This is the reason for the strange I shape. When we cut out the material from center of the beam, we can reduce the overall weight of the beam.
+---
+## Shear Stress
+# ![stressshear](pics/shear-stress-I-beam.webp)<!-- .element height="70%" width="50%" -->
+
+$$\tau_{max}=\frac{V}{8I_ct_w}\left(bh^2-bh^2_w+t_wh^2_w\right)$$
+
+source: https://mechanicalc.com/reference/beam-analysis
+further reading: https://roymech.org/Useful_Tables/Beams/Shear_stress.html
+Note: Shear stress is a bit different. This is a shear stress formula, but for simplification purposes, we will use the average shear stress, V/A in our examples.
+---
+# Example
+Note: This week we will do a simple example with this I-beam and go through the information that you need for standard cross sections. This is an example calculation involving a beam.
+---
+<!-- .slide: data-auto-animate -->
+<!-- .slide: data-background="pics/example.png" data-background-size="auto" data-background-position="right" data-background-transition="slide"} -->
+
+A beam is made up of two W 310 x 39 beams.
+Note: In this example, a beam is made up of two W 310 x 39 beams stacked one on top of the other.
+---
+<!-- .slide: data-auto-animate -->
+<!-- .slide: data-background="pics/example.png" data-background-size="auto" data-background-position="right" data-background-transition="slide"} -->
+
+A beam is made up of two W 310 x 39 beams.
+
+L = 8.1 m.
+
+Note: The length, L is 8.1 meters.
+---
+<!-- .slide: data-auto-animate -->
+<!-- .slide: data-background="pics/example.png" data-background-size="auto" data-background-position="right" data-background-transition="slide"} -->
+
+A beam is made up of two W 310 x 39 beams.
+
+$\sigma_{allow}=154.3\ MPa$
+
+Note: The allowable bending stress is 154.3 MPa.
+
+---
+<!-- .slide: data-auto-animate -->
+<!-- .slide: data-background="pics/example.png" data-background-size="auto" data-background-position="right" data-background-transition="slide"} -->
+
+A beam is made up of two W 310 x 39 beams.
+
+$\tau_{allow}=107.6\ MPa$
+
+Note: And the allowable shear stress is 107.6 MPa.
+
+---
+<!-- .slide: data-auto-animate -->
+<!-- .slide: data-background="pics/example.png" data-background-size="auto" data-background-position="right" data-background-transition="slide"} -->
+
+A beam is made up of two W 310 x 39 beams.
+
+w = ? N/m
+
+Note: What is the allowable load that this beam can withstand.
+
+---
+# Solution
+
+Note: The first thing we have to do is to figure out the properties of this W 310 x 39 beam.
+
+---
+<!-- .slide: data-auto-animate -->
+# ![w310](pics/w310.png)<!-- .element height="70%" width="85%" -->
+
+https://duckduckgo.com/?q=w310+x+39
+
+source: https://www.engineeringtoolbox.com/american-wide-flange-steel-beams-d_1318.html
+
+Note: If you do a web search, the properties of this beam is helfully listed out. I have reproduced a part of the table here.
+---
+<!-- .slide: data-auto-animate -->
+# ![w310](pics/w310.png)<!-- .element height="70%" width="85%" -->
+<!-- .slide: data-background="pics/w310x39.png" data-background-size="auto" data-background-position="bottom right" data-background-transition="slide"} -->
+
+$h=$ 310 mm
+
+Note: Based on this table, the depth, h is 310 mm.
+---
+<!-- .slide: data-auto-animate -->
+# ![w310](pics/w310.png)<!-- .element height="70%" width="85%" -->
+<!-- .slide: data-background="pics/w310x39.png" data-background-size="auto" data-background-position="bottom right" data-background-transition="slide"} -->
+
+$w= $ 165 mm
+
+Note: The width, w is 165 mm.
+---
+<!-- .slide: data-auto-animate -->
+# ![w310](pics/w310.png)<!-- .element height="70%" width="85%" -->
+<!-- .slide: data-background="pics/w310x39.png" data-background-size="auto" data-background-position="bottom right" data-background-transition="slide"} -->
+
+$A= $ 4940 mm$^2$
+
+Note: The area, A is 4940 mm2.
+---
+<!-- .slide: data-auto-animate -->
+# ![w310](pics/w310.png)<!-- .element height="70%" width="85%" -->
+<!-- .slide: data-background="pics/w310x39.png" data-background-size="auto" data-background-position="bottom right" data-background-transition="slide"} -->
+
+$I_x= $ 85.27$\times10^6$ mm$^4$
+
+Note: And the moment of inertia, I is 83 million mm to the fourth.
+---
+<!-- .slide: data-auto-animate -->
+# ![example](pics/example.png)<!-- .element height="50%" width="70%" -->
+<!-- .slide: data-background="pics/w310x39.png" data-background-size="auto" data-background-position="bottom right" data-background-transition="slide"} -->
+
+$I= I_x+Ar^2$
+
+Note: The moment of inertia is a bit complicated because we have two beams stacked on top of each other. So we have to go back to the general form of the moment of inertia equation.
+---
+<!-- .slide: data-auto-animate -->
+# ![example](pics/example.png)<!-- .element height="50%" width="70%" -->
+<!-- .slide: data-background="pics/w310x39.png" data-background-size="auto" data-background-position="bottom right" data-background-transition="slide"} -->
+
+$I= \left(85.27\times10^6\right)+\left(4940\right)\left(\frac{310}{2}\right)^2$
+
+Note: We replace Ix, A and r with the values we obtained from the table. r is h/2 because we use the centre line as the neutral axis.
+---
+<!-- .slide: data-auto-animate -->
+# ![example](pics/example.png)<!-- .element height="50%" width="70%" -->
+<!-- .slide: data-background="pics/w310x39.png" data-background-size="auto" data-background-position="bottom right" data-background-transition="slide"} -->
+
+$I= \left(85.27\times10^6\right)+\left(4940\right)\left(\frac{310}{2}\right)^2$
+
+$I_{total}= 2\left[\left(85.27\times10^6\right)+\left(4940\right)\left(\frac{310}{2}\right)^2\right]$
+
+Note: And since we have two beams stacked together, we multiply the whole thing by 2.
+---
+<!-- .slide: data-auto-animate -->
+# ![example](pics/example.png)<!-- .element height="50%" width="70%" -->
+<!-- .slide: data-background="pics/w310x39.png" data-background-size="auto" data-background-position="bottom right" data-background-transition="slide"} -->
+
+$I_{total}= 2\left[\left(85.27\times10^6\right)+\left(4940\right)\left(\frac{310}{2}\right)^2\right]$
+
+$I_{total}= 4.0791\times10^8$ mm$^4$
+
+Note: This gives us a total moment of inertia of 407 million mm to the fourth.
+---
+<!-- .slide: data-auto-animate -->
+# ![example](pics/example.png)<!-- .element height="50%" width="70%" -->
+<!-- .slide: data-background="pics/w310x39.png" data-background-size="auto" data-background-position="bottom right" data-background-transition="slide"} -->
+
+$\sigma_{allow}=\frac{Mc}{I}$
+
+Note: The next step is to calculate the stresses.
+---
+<!-- .slide: data-auto-animate -->
+# ![example](pics/example.png)<!-- .element height="50%" width="70%" -->
+<!-- .slide: data-background="pics/w310x39.png" data-background-size="auto" data-background-position="bottom right" data-background-transition="slide"} -->
+
+$\sigma_{allow}=\frac{Mc}{I}$
+
+$154.3\times10^6=\frac{8.1\times{w}\times\frac{8.1}{2\times2\times2}\times310 \times \left(1\times10^{-3}\ m/mm\right)}{\left(4.0791\times10^8\ mm^4\right)\times\left(1\times10^{-3}\ m/mm\right)^4}$
+
+Note: We replace the variables with the numbers we have.
+---
+<!-- .slide: data-auto-animate -->
+# ![example](pics/example.png)<!-- .element height="50%" width="70%" -->
+<!-- .slide: data-background="pics/w310x39.png" data-background-size="auto" data-background-position="bottom right" data-background-transition="slide"} -->
+
+$\sigma_{allow}=\frac{Mc}{I}$
+
+$154.3\times10^6=6.2327\times10^3w$
+
+Note: And we get the following equation.
+---
+<!-- .slide: data-auto-animate -->
+# ![example](pics/example.png)<!-- .element height="50%" width="70%" -->
+<!-- .slide: data-background="pics/w310x39.png" data-background-size="auto" data-background-position="bottom right" data-background-transition="slide"} -->
+
+$154.3\times10^6=6.2327\times10^3w$
+
+$\Rightarrow w=24.7565$ kN/m
+
+Note: which implies that the distributed load, w is 24.8 kN/m
+---
+<!-- .slide: data-auto-animate -->
+# ![example](pics/example.png)<!-- .element height="50%" width="70%" -->
+<!-- .slide: data-background="pics/w310x39.png" data-background-size="auto" data-background-position="bottom right" data-background-transition="slide"} -->
+
+$\tau=\frac{V}{A}$
+
+$V=\frac{wL}{2}$
+
+Note: To confirm whether this load is safe we can look at the shear stress. The maximum shear load for this type of load is wL over 2.
+---
+<!-- .slide: data-auto-animate -->
+# ![example](pics/example.png)<!-- .element height="50%" width="70%" -->
+<!-- .slide: data-background="pics/w310x39.png" data-background-size="auto" data-background-position="bottom right" data-background-transition="slide"} -->
+
+$V=\frac{wL}{2}$
+
+$\tau=\frac{wL}{2A}$
+
+Note: Then include this into the formula for tau.
+---
+<!-- .slide: data-auto-animate -->
+# ![example](pics/example.png)<!-- .element height="50%" width="70%" -->
+<!-- .slide: data-background="pics/w310x39.png" data-background-size="auto" data-background-position="bottom right" data-background-transition="slide"} -->
+
+$\tau=\frac{wL}{2A}$
+
+$\tau=\frac{\left(24.7565\times10^3\right)\times8.1}{2\times\left(2\times4940\right)}$
+
+Note: We replace the variables with all the numbers we have.
+---
+<!-- .slide: data-auto-animate -->
+# ![example](pics/example.png)<!-- .element height="50%" width="70%" -->
+<!-- .slide: data-background="pics/w310x39.png" data-background-size="auto" data-background-position="bottom right" data-background-transition="slide"} -->
+
+$\tau=\frac{\left(24.7565\times10^3\right)\times8.1}{2\times\left(2\times4940\right)}$
+
+$\tau=10.1481$ MPa
+
+Note: Which gives us \tau of 10.2 MPa
+---
+<!-- .slide: data-auto-animate -->
+# ![example](pics/example.png)<!-- .element height="50%" width="70%" -->
+<!-- .slide: data-background="pics/w310x39.png" data-background-size="auto" data-background-position="bottom right" data-background-transition="slide"} -->
+
+$\tau=10.1481$ MPa
+
+$\tau_{allow}=107.6$ MPa $\Rightarrow \tau<\tau_{allow}$
+
+Note: since the max tau is 107.6 MPa, the value of tau caused by this load is smaller than the maximum allowable value.
+---
+<!-- .slide: data-auto-animate -->
+# ![example](pics/example.png)<!-- .element height="50%" width="70%" -->
+<!-- .slide: data-background="pics/w310x39.png" data-background-size="auto" data-background-position="bottom right" data-background-transition="slide"} -->
+
+$\tau_{allow}=107.6$ MPa $\Rightarrow \tau<\tau_{allow}$
+
+$\therefore$ this beam will not experience shear failure
+
+Note: Therefore this beam will not fail through shear.
+---
 
 <!-- .slide: data-auto-animate -->
 ## Thank you! 
 <!-- .slide: data-background="pics/wallpaper.jpg" data-background-size="cover" data-background-position="middle" data-background-transition="slide"} -->
 # ![pencil.png](pics/pencil.png)<!-- .element height="10%" width="10%" -->				
 				
-Note: Speaker notes				
+Note: And that's all we have for this week. Try to go through the simple example calculation that we have. 
 ---
 
 

@@ -1,0 +1,49 @@
+// cantilever
+square(size = [100, 10], center = true);
+
+// point A
+color("#000000")
+translate([-70,10,0])
+text("A",size=7);
+
+// point B
+color("#000000")
+translate([10,10,0])
+text("B",size=7);
+
+// point C
+color("#000000")
+translate([50,10,0])
+text("C",size=7);
+
+// cantilever length
+color("#000000")
+translate([-50,-40,0])
+rotate([0,0,0])
+dimensions(100, line_width=DIM_LINE_WIDTH, loc=DIM_CENTER, mytext="L/2");
+
+// Fay
+color("#000000")
+translate([-50,-60,0])
+rotate([0,0,90])
+line(length=50, width=DIM_LINE_WIDTH, height=DIM_HEIGHT, left_arrow=false, right_arrow=true);
+color("#000000")
+translate([-80,-30,0])
+text("FAy",size=10);
+
+// Fay
+color("#000000")
+translate([0,60,0])
+rotate([0,0,270])
+line(length=50, width=DIM_LINE_WIDTH, height=DIM_HEIGHT, left_arrow=false, right_arrow=true);
+color("#000000")
+translate([-30,30,0])
+text("FBy",size=10);
+
+// MC
+color("#000000")
+translate([50,0,0])
+moment_circle(15,96);
+color("#000000")
+translate([70,-20,0])
+text("MC",size=10);
